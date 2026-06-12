@@ -1,9 +1,0 @@
-task mode: create
-primary deck-profile: engineering-platform
-secondary gates: product-platform, education analytics
-required proof objects: system architecture map, ML/XAI workflow, role/module map, testing evidence, future roadmap
-source requirements: F:\final2GI24MC047.pdf and local PersistIQ repository under F:\persistiq_v2\persistiq
-asset requirements: editable technical diagrams plus icon/image assets where they clarify audience, data flow, and platform modules
-brand constraints: keep PersistIQ as the first-viewport signal; use restrained academic technology styling with blue, emerald, amber, and rose accents
-QA gates: diagrams must have clear labels, no ambiguous connector direction, readable text at 16:9, and no generic filler claims
-known missing inputs: no official institution logo or UI screenshots were supplied, so product visuals are recreated as editable dashboard-style panels

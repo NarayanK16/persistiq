@@ -1,6 +1,0 @@
-import { bg, footer, title, panel, label, node, arrow, AS, C } from "./common.mjs";
-export async function slide07(presentation,ctx){const slide=presentation.slides.add(); bg(slide,ctx); title(slide,ctx,"task cluster 3","Explainability and adaptive coaching made the recommendations actionable.",7);
-  panel(slide,ctx,70,198,1070,372,C.white); const steps=[["Candidate data","skills, projects,\ncertifications"],["Career intelligence","ranking + role\nprobabilities"],["Explainable AI","why this role,\nmissing skills"],["Roadmap engine","weekly actions,\ncourses"],["Progress tracker","completion and\nadaptive updates"]];
-  steps.forEach((s,i)=>{const x=110+i*205;node(slide,ctx,s[0],x,264,150,104,[C.blue,C.teal,C.amber,C.green,C.red][i],s[1]); if(i<steps.length-1) arrow(slide,ctx,x+154,316,x+198,"#93C5FD");});
-  label(slide,ctx,"Integrated response design",112,420,260,22,{size:17,color:C.ink,bold:true}); label(slide,ctx,"The final API response combined top roles, skill score, ranking information, skill gaps, course recommendations, weekly plan, and explanation text in one dashboard-ready structure.",112,452,650,54,{size:17,color:C.muted});
-  await ctx.addImage(slide,{path:`${AS}/page16_img01.png`,left:794,top:412,width:292,height:118,fit:"contain",alt:"Career path recommendation screenshot"}); footer(slide,ctx,7); return slide;}
