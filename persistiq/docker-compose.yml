@@ -1,0 +1,50 @@
+version: '3.9'
+
+services:
+  # ─── FastAPI Backend ──────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: persistiq_backend
+    env_file: ./backend/.env
+    ports:
+      - '8000:8000'
+    volumes:
+      # Persist trained models across container restarts
+      - ml_models:/app/ml/saved_models
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+    networks:
+      - persistiq_net
+
+  # ─── React Frontend (Dev only — use Vercel in prod) ───────────────────────────
+  frontend:
+    image: node:20-alpine
+    container_name: persistiq_frontend
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - '5173:5173'
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - persistiq_net
+
+networks:
+  persistiq_net:
+    driver: bridge
+
+volumes:
+  ml_models:

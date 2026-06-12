@@ -1,0 +1,21 @@
+name,age,grade,gender,attendance_rate,exam_score,assignment_completion,participation_score,num_absences,failed_subjects,socioeconomic_index,distance_from_school,study_hours_per_week
+Rahul Rao,17,11th,Male,96,89,92,86,2,0,66,3.2,12
+Aisha Khan,17,11th,Female,45,28,30,20,25,7,18,18.0,0
+Vikram Yadav,17,11th,Male,85,70,75,65,6,1,45,8.0,6
+Sneha Roy,17,11th,Female,98,94,96,92,1,0,75,2.0,14
+Aman Saxena,17,11th,Male,68,52,58,48,14,3,32,12.0,3
+Pooja Agarwal,17,11th,Female,91,82,85,80,4,0,58,4.5,9
+Karan Mehra,17,11th,Male,76,62,68,58,10,2,40,9.8,5
+Zara Sheikh,17,11th,Female,88,78,82,76,5,0,55,5.2,8
+Siddharth Bose,17,11th,Male,52,35,40,30,21,5,22,15.5,1
+Rashi Jain,17,11th,Female,95,88,90,85,2,0,64,3.6,11
+Omer Farooq,17,11th,Male,82,65,70,60,8,1,48,7.8,6
+Tanya Sethi,17,11th,Female,99,96,98,95,0,0,82,1.2,16
+Pranav Kulkarni,17,11th,Male,60,42,48,38,17,4,28,13.5,2
+Isha Malhotra,17,11th,Female,93,85,88,84,3,0,60,4.0,10
+Yash Thakur,17,11th,Male,72,55,60,50,12,2,36,10.5,4
+Simran Kaur,17,11th,Female,86,74,80,72,5,0,52,6.0,7
+Harsh Vardhan,17,11th,Male,97,92,95,90,1,0,70,2.8,13
+Gauri Nanda,17,11th,Female,58,38,42,32,19,5,25,14.8,1
+Abhinav Pillai,17,11th,Male,89,80,84,78,4,0,56,5.0,9
+Kriti Dutta,17,11th,Female,79,66,72,62,9,1,42,8.5,5
